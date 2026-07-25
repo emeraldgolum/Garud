@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTTM</string>
+    <string name="app_full_name">Offline Team Tracker &amp; Messenger</string>
+    <string name="mesh_notification_channel">Team Mesh Service</string>
+    <string name="mesh_notification_title">OTTM is active</string>
+    <string name="mesh_notification_text">Sharing location and standing by for team messages (offline)</string>
+    <string name="sos_notification_channel">Emergency Alerts</string>
+</resources>

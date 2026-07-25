@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple placeholder glyph: crosshair / locate pin, replace with final artwork -->
+    <path
+        android:fillColor="#F5F3EC"
+        android:pathData="M54,24 C41,24 30,35 30,48 C30,66 54,90 54,90 C54,90 78,66 78,48 C78,35 67,24 54,24 Z" />
+    <path
+        android:fillColor="#3B4A2A"
+        android:pathData="M54,36 C46.3,36 40,42.3 40,50 C40,57.7 46.3,64 54,64 C61.7,64 68,57.7 68,50 C68,42.3 61.7,36 54,36 Z" />
+</vector>

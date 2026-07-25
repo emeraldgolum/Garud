@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ottm_olive_900">#1B2313</color>
+    <color name="ottm_olive_700">#3B4A2A</color>
+    <color name="ottm_olive_500">#5A6E3F</color>
+    <color name="ottm_sand_200">#D9CBA0</color>
+    <color name="ottm_amber_500">#D98E2C</color>
+    <color name="ottm_red_600">#C0392B</color>
+    <color name="ottm_white">#F5F3EC</color>
+    <color name="ottm_black">#12140F</color>
+</resources>
